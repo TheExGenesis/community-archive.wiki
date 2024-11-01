@@ -1,0 +1,27 @@
+One of the first apps we built on top of the Twitter Community Archive is a "Google trends" like app. Try it here: https://labs-community-archive.streamlit.app/. [Source code](https://github.com/TheExGenesis/community-archive-apps/).
+
+Below is a few interesting use cases & insights people have found so far using this tool. _(If you find anything novel/interesting please let us know!)_
+
+## Visualizing how ideas spread over time 
+
+Most of the people who have contributed their twitter data so far belong to a community that calls itself "tpot" (this part of twitter). It didn't always have this name, there was some debate around it before it settled. We can see this happening in the graph below:
+
+<img src="https://github.com/user-attachments/assets/fc3264fb-4b7b-4be8-99b5-7f3b64c91c8a" width="400" />
+
+- Sept 2021, the word "tpot" first appeared
+- By March 2022, its usage grew to match the other competing names
+- Right after that inflection point, both "postrat" & "ingroup" usage died, the community had accepted the new name
+
+You can select a region of this graph to filter tweets by that time range. 
+
+<img src="https://github.com/user-attachments/assets/73bd2b6e-6e45-47bf-9247-216fa7715fe2" width="350" />
+
+
+The individual tweets you find here all link back to twitter, so you can read the context of the discussion even though we only have a very small subset of twitter data. This is the real power of integration over data silos: we don't need all the data to find useful insights. Communities can create these open source "views" into their data 
+
+--- 
+
+Notes:
+
+- At the time of writing, this is searching ~3 million from 120 accounts.
+- X Premium Radar
