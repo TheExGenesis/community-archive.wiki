@@ -14,14 +14,20 @@ Most of the people who have contributed their twitter data so far belong to a co
 
 You can select a region of this graph to filter tweets by that time range. 
 
-<img src="https://github.com/user-attachments/assets/73bd2b6e-6e45-47bf-9247-216fa7715fe2" width="350" />
+<img src="https://github.com/user-attachments/assets/73bd2b6e-6e45-47bf-9247-216fa7715fe2" width="550" />
 
 
-The individual tweets you find here all link back to twitter, so you can read the context of the discussion even though we only have a very small subset of twitter data. This is the real power of integration over data silos: we don't need all the data to find useful insights. Communities can create these open source "views" into their data 
+The individual tweets you find here all link back to twitter, so you can read the context of the discussion even though we only have a very small subset of twitter data. This is the real power of integration over data silos: we don't need all the data to find useful insights. Individual communities can create these open source "views" into their own data & use it side by side with the global search tools. 
+
+The really exciting thing about this being open source / open data is that we can recreate this search _across communities_. You could plug in Mastodon/Bsky data, or even blog posts on LessWrong / Substack. In fact, you could even track how ideas spread across these channels (take the most popular blog posts, how many of them originate as discussions on twitter. Or vice versa: which blogs trigger the most discussion & generate new vocabulary for the community?)
+
+
 
 --- 
 
 Notes:
 
 - At the time of writing, this is searching ~3 million from 120 accounts.
+- ChatGPT in google trends
+- Vibecamp
 - X Premium Radar
